@@ -213,3 +213,20 @@ dialog.vdlg .x{position:absolute;top:10px;right:10px;z-index:2;width:44px;height
   section h2{font-size:1.8rem}
   .nav .brand{font-size:1.05rem}
 }
+
+/* Arbeitsproben mit Video-Vorschaubild */
+.wk .th{aspect-ratio:4/5;overflow:hidden;background:#1A2420}
+.wk .th img.poster{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;border-radius:0;object-fit:cover;object-position:50% 30%;box-shadow:none;transition:transform .4s}
+.wk:hover .th img.poster{transform:scale(1.04)}
+.wk .th::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.45))}
+.wk .th img.badge{position:absolute;left:10px;top:10px;width:44px;height:44px;aspect-ratio:1;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #fff,0 6px 16px rgba(0,0,0,.25);z-index:1}
+.wk .play{z-index:1;left:50%;top:50%;right:auto;bottom:auto;transform:translate(-50%,-50%);width:56px;height:56px;background:rgba(255,255,255,.92);transition:transform .2s}
+.wk .play::after{left:22px;top:17px;border-left-width:17px;border-top-width:11px;border-bottom-width:11px}
+.wk:hover .play{transform:translate(-50%,-50%) scale(1.08)}
+.wk .dur{position:absolute;right:10px;bottom:10px;z-index:1;background:rgba(0,0,0,.6);color:#fff;font-size:.8rem;font-weight:600;padding:2px 8px;border-radius:999px}
+@media (max-width:560px){
+  .wk .th{aspect-ratio:9/14}
+  .wk .th img.badge{width:30px;height:30px;left:6px;top:6px}
+  .wk .play{width:40px;height:40px}.wk .play::after{left:16px;top:12px;border-left-width:12px;border-top-width:8px;border-bottom-width:8px}
+  .wk .dur{right:6px;bottom:6px;font-size:.72rem}
+}

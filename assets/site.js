@@ -45,7 +45,7 @@
       btn.addEventListener("click", function () {
         if (hero && !hero.paused) { heroWasPlaying = true; hero.pause(); }
         var src = btn.getAttribute("data-video");
-        if (dv.getAttribute("src") !== src) dv.src = src;
+        if (dv.getAttribute("src") !== src) { dv.poster = btn.getAttribute("data-poster") || ""; dv.src = src; }
         dlg.setAttribute("aria-label", btn.getAttribute("data-title") || "Video");
         if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", "");
         var p = dv.play(); if (p && p.catch) p.catch(function () {});
