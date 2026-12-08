@@ -85,7 +85,7 @@ Website: https://saied-production.netlify.app
 ### Öffnungszeiten
 Mo–Fr 9:00–18:00 [anpassen] · Sa/So: nach Vereinbarung
 
-### Beschreibung (max. 750 Zeichen – dieser Text hat ca. 690)
+### Beschreibung (max. 750 Zeichen – dieser Text hat ca. 570)
 Ich produziere Social-Media-Videos für Betriebe in Berlin: Reels und TikToks für Restaurants, Cafés, Praxen, Hotels, Makler und Unternehmen. Von der Idee über den Dreh vor Ort bis zum fertigen Schnitt übernehme ich alles, auf Wunsch auch die Betreuung Ihrer Kanäle. Mein eigener TikTok-Account hat über 69.000 Follower, außerdem habe ich Werbevideos für adidas und Xiaomi umgesetzt. Mein Ziel sind Videos, die authentisch wirken, zu Ihrem Betrieb passen und Ihnen echte Anfragen bringen. Das Erstgespräch ist kostenlos: Ich bringe konkrete Videoideen für Ihren Betrieb mit.
 
 ### Dienstleistungen (einzeln anlegen)
