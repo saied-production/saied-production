@@ -1,3 +1,9 @@
+[[redirects]]
+  from = "/CLAUDE.md"
+  to = "/404"
+  status = 404
+  force = true
+
 [[headers]]
   for = "/assets/fonts/*"
   [headers.values]
