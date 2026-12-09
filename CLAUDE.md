@@ -4,7 +4,7 @@ Gilt für alle Mails, die ich (Claude) für Umran an Firmen schreibe.
 
 ## Persönlicher Bezug
 - Jede Mail bekommt einen persönlichen Bezug zur Firma, vorher auf ihrer Website oder in der Anzeige recherchiert.
-- **Kurz, knapp und genau:** zwei bis drei Sätze, ein konkretes Detail der Firma, dann warum das auf Social Media gut ankommt. Keine langen Absätze.
+- **Sehr kurz: genau EIN Satz.** Ein konkretes Detail der Firma plus „… ist genau der Content, der auf Social Media ankommt“. Beispiel Curano: „Ihr Team aus Physio-, Ergo- und Logopädie, das Hand in Hand arbeitet, ist genau der Content, der auf Social Media ankommt.“
 - Umran keine Erfahrungen andichten, die er nicht nennt, zum Beispiel nicht „ich drehe schon für Arztpraxen“. Stattdessen sagen, dass die Firma sich gut auf Social Media vermarkten lässt.
 
 ## Aufbau
